@@ -1,14 +1,3 @@
-"""
-Sales & Performance Dashboard
------------------------------
-A data visualization dashboard built entirely in Python:
-  - Streamlit for the UI (filters, KPI cards, tabs, tables)
-  - Pandas for data wrangling
-  - Matplotlib + Seaborn for the charts
-
-Run with:  streamlit run app.py
-"""
-
 import io
 from datetime import datetime
 
